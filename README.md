@@ -18,10 +18,7 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Dhanush%20Atmakuri&fontSize=54&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=AI%20Systems%20Engineer%20%C2%B7%20Full%20Stack%20Architect&descSize=17&descAlignY=62&descColor=b2f0ff&color=0:050d1a,40:0a2540,70:006e7f,100:00c8d4&animation=fadeIn&section=header" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=800&color=00D4E8&center=true&vCenter=true&width=600&lines=Building+AI-powered+systems+at+scale;Full+Stack+%C3%97+Machine+Learning+%C3%97+Product;Turning+raw+ideas+into+production+reality;Systems+that+evolve+%E2%80%94+not+just+ship" />
-
-<br/><br/>
+<br/>
 
 <a href="https://dhanush-portfolio-self.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-050d1a?style=for-the-badge&logo=vercel&logoColor=00D4E8"/>
@@ -96,87 +93,6 @@ My work is about more than shipping features — it's about designing systems wi
 </td>
 </tr>
 </table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     PROJECTS
-     ═══════════════════════════════════════════════════════════ -->
-
-### Projects
-
-<!-- ── PROJECT 1 ─────────────────────────────────────────── -->
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
-<tr>
-<td width="4" bgcolor="#00D4E8" style="border-radius:4px"></td>
-<td width="20"></td>
-<td valign="top">
-
-**TutorBoard** &nbsp;·&nbsp; <sub>AI Learning Engine</sub>
-
-AI-powered system that generates dynamic visual explanations from natural language queries. Built for clarity over speed — TutorBoard adapts to user intent, applies structured reasoning, and renders multi-step breakdowns visually.
-
-`Python` `React` `LLM` `Adaptive UI`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ── PROJECT 2 ─────────────────────────────────────────── -->
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
-<tr>
-<td width="4" bgcolor="#00D4E8" style="border-radius:4px"></td>
-<td width="20"></td>
-<td valign="top">
-
-**hLPU Platform** &nbsp;·&nbsp; <sub>Mentorship & Hiring Ecosystem</sub>
-
-Scalable platform connecting students with alumni for mentorship, hiring, and structured growth. Includes real-time communication, role-based workflows, and matching algorithms designed to handle network-scale adoption.
-
-`Node.js` `React` `MySQL` `Real-time Systems`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ── PROJECT 3 ─────────────────────────────────────────── -->
-<table width="100%" border="0" cellspacing="0" cellpadding="12">
-<tr>
-<td width="4" bgcolor="#00D4E8" style="border-radius:4px"></td>
-<td width="20"></td>
-<td valign="top">
-
-**AI Invoice Intelligence** &nbsp;·&nbsp; <sub>Document Automation Pipeline</sub>
-
-OCR + NLP pipeline that converts unstructured invoice documents into structured, automation-ready data. Handles diverse input formats with high field-extraction accuracy and feeds directly into downstream workflow automation.
-
-`Python` `OCR` `NLP` `Pipeline Architecture`
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════
-     ACTIVITY GRAPH
-     ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1376&bg_color=050d1a&color=00D4E8&line=00D4E8&point=ffffff&hide_border=true&area=true&area_color=00D4E8" />
-
-</div>
-
-<!-- Snake contribution animation — requires GitHub Actions setup  -->
-<!-- Setup guide: https://github.com/Platane/snk                  -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Dhanush1376/Dhanush1376/output/github-contribution-grid-snake-dark.svg" />
-</div>
 
 ---
 
