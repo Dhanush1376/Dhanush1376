@@ -24,11 +24,11 @@
   <img src="https://img.shields.io/badge/Portfolio-050d1a?style=for-the-badge&logo=vercel&logoColor=00D4E8"/>
 </a>
 &nbsp;
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-URL">
+<a href="https://linkedin.com/in/Dhanush1376">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
-<a href="mailto:yourmail@gmail.com">
+<a href="mailto:dhanush1376@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
