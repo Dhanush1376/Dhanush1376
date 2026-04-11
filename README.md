@@ -1,127 +1,134 @@
-<!-- ================= HERO BANNER ================= -->
+<!-- ============================================================
+     DHANUSH ATMAKURI — GitHub Profile README
+     ============================================================
+     EASY EDIT GUIDE:
+     - Name/Title    → search "Dhanush Atmakuri" to update
+     - GitHub user   → search "Dhanush1376" to update all stats cards
+     - Portfolio URL → search "dhanush-portfolio-self.vercel.app"
+     - LinkedIn URL  → search "linkedin.com/in/YOUR-LINK"
+     - Email         → search "yourmail@gmail.com"
+     - Projects      → edit the "PROJECTS" section below
+     - Tech icons    → edit the skillicons.dev URL
+     ============================================================ -->
 
+<!-- BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=Dhanush%20Atmakuri&fontSize=45&color=0:000000,100:1a1a2e&fontColor=00F7FF&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Dhanush%20Atmakuri&fontSize=52&fontColor=ffffff&color=0:0a0a0f,50:0d1b2a,100:00F7FF&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20Engineer%20%C2%B7%20Full%20Stack%20Architect&descSize=18&descAlignY=58&descColor=99eeff" />
 </p>
 
-<h3 align="center">AI Systems • Full Stack Engineering • Scalable Product Builder</h3>
-
+<!-- TYPING HEADLINE -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Designing+AI+Systems;Building+Full+Stack+Apps;From+Idea+to+Production;System+Thinking+Approach" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=580&lines=Building+AI-powered+systems+at+scale;Full+Stack+%C3%97+Machine+Learning+%C3%97+Product;Turning+raw+ideas+into+production+reality;Systems+that+evolve+%E2%80%94+not+just+ship" />
 </p>
 
+<br/>
+
+<!-- QUICK LINKS -->
 <p align="center">
   <a href="https://dhanush-portfolio-self.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-%23000000?style=for-the-badge&logo=vercel&logoColor=00F7FF"/>
   </a>
+  &nbsp;
   <a href="https://linkedin.com/in/YOUR-LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  &nbsp;
   <a href="mailto:yourmail@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## System Profile
+## Who I Am
 
-I build production-grade systems that combine AI, backend engineering, and real-world usability.
-My focus is not just building features — but designing scalable systems with measurable impact.
+I'm an **AI Systems Engineer** and **Full Stack Architect** who builds products that live at the intersection of intelligence and scale. My work is about more than shipping features — it's about designing systems with the structural integrity to evolve.
 
-* Domain: AI/ML + Full Stack Systems
-* Strength: Turning ideas into working products
-* Current Focus: System design, performance optimization
+I operate at the full depth of the stack: from model pipelines and inference logic down to API design, frontend experience, and deployment infrastructure.
+
+---
+
+## What I Focus On
+
+| Area | Description |
+|---|---|
+| 🤖 AI Engineering | LLM pipelines, OCR/NLP automation, adaptive learning systems |
+| 🏗️ System Architecture | Scalable backends, real-time infra, clean API contracts |
+| ⚡ Performance | Latency-aware design, efficient data flow, production-grade reliability |
+| 🎯 Product Thinking | Building for real users, not just demos |
 
 ---
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,react,nodejs,html,css,tailwind,mysql,git,github,vercel" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,nodejs,html,css,tailwind,mysql,git,github,vercel&theme=dark&perline=7" />
 </p>
 
 ---
 
-## Featured Systems
+## Projects
 
-### TutorBoard — AI Visual Learning Engine
+<!-- ── PROJECT 1 ──────────────────────────────────────────── -->
+### 🧠 TutorBoard
+> AI-powered learning engine — generates dynamic visual explanations from natural language queries
 
-<p>
-<img src="https://img.shields.io/badge/AI-System-00F7FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Visualization-1a1a2e?style=flat-square"/>
-<img src="https://img.shields.io/badge/Interactive-Learning-blue?style=flat-square"/>
-</p>
-
-Transforms user queries into structured, step-by-step visual explanations using dynamic rendering and AI reasoning.
+Built for clarity, not just output. TutorBoard adapts explanations to user intent, uses structured reasoning to produce multi-step breakdowns, and renders them visually. Focus: interaction design + adaptive AI.
 
 ---
 
-### hLPU — Career Networking Platform
+<!-- ── PROJECT 2 ──────────────────────────────────────────── -->
+### 🔗 hLPU Platform
+> Scalable mentorship and hiring ecosystem for students and alumni
 
-<p>
-<img src="https://img.shields.io/badge/FullStack-green?style=flat-square"/>
-<img src="https://img.shields.io/badge/RealTime-Chat-orange?style=flat-square"/>
-<img src="https://img.shields.io/badge/SystemDesign-purple?style=flat-square"/>
-</p>
-
-Connects students with alumni for mentorship, referrals, and job opportunities with real-time interaction.
+End-to-end platform with real-time communication, structured matching algorithms, and role-based workflows. Designed to handle network effects as adoption grows.
 
 ---
 
-### AI Invoice Data Extraction Pipeline
+<!-- ── PROJECT 3 ──────────────────────────────────────────── -->
+### 🧾 AI Invoice Intelligence
+> OCR + NLP pipeline that converts raw invoice documents into structured, automation-ready data
 
-<p>
-<img src="https://img.shields.io/badge/OCR-red?style=flat-square"/>
-<img src="https://img.shields.io/badge/NLP-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/Automation-green?style=flat-square"/>
-</p>
-
-End-to-end pipeline converting invoices into structured, validated JSON for financial automation.
+Handles unstructured inputs across formats, extracts key fields with high accuracy, and feeds downstream workflow automation. Built for reliability in production environments.
 
 ---
 
-## System Metrics
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dhanush1376&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhanush1376&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Dhanush1376&show_icons=true&theme=transparent&title_color=00F7FF&text_color=cccccc&icon_color=00F7FF&hide_border=true&rank_icon=github" height="155"/>
+  &nbsp;
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhanush1376&theme=transparent&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&hide_border=true&sideLabels=cccccc&dates=aaaaaa" height="155"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dhanush1376&theme=tokyonight&no-frame=true&row=1&column=6"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1376&bg_color=0d1117&color=00F7FF&line=00F7FF&point=ffffff&hide_border=true&area=true&area_color=00F7FF" />
+</p>
+
+<!-- Snake contribution animation — requires GitHub Actions setup -->
+<!-- Setup guide: https://github.com/Platane/snk -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Dhanush1376/Dhanush1376/output/github-contribution-grid-snake-dark.svg" />
 </p>
 
 ---
 
-## Activity Visualization
+## Principles
+
+```
+Systems > Features       — A well-designed system outlives any single feature
+Clarity > Complexity     — If it needs a long explanation, redesign it
+Execution > Ideas        — Ideas are cheap; working systems are not
+```
+
+---
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1376&theme=tokyo-night&hide_border=true"/>
+  <i>"A year spent in artificial intelligence is enough to make one believe in God."</i><br/>
+  <sub>— Alan Perlis</sub>
 </p>
 
----
-
-## Contribution Snake
-
+<!-- FOOTER WAVE -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dhanush1376/Dhanush1376/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## Engineering Mindset
-
-I approach development as system design rather than isolated coding.
-Each build is optimized for scalability, clarity, and real-world deployment.
-
----
-
-## Closing Thought
-
-"A year spent in artificial intelligence is enough to make one believe in God."
-— Alan Perlis
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:000000&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0a0a0f&height=100&section=footer" />
 </p>
