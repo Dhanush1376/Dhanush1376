@@ -6,17 +6,17 @@
 -->
 
 <p align="center">
-  <a href="https://www.dhanu.me/"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/hero.svg" width="100%" alt="Dhanush Atmakuri — Full-Stack Engineer & AI Systems Builder. What I do: web, apps, commerce, AI, automation, design."/></a>
-  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/h-work.svg" width="100%" alt="Selected work"/>
-  <a href="https://www.dhanu.me/work/washing-basket"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-01.svg" width="49%" alt="Washing Basket"/></a>
-  <a href="https://www.dhanu.me/work/siri-arts-and-crafts"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-02.svg" width="49%" alt="Siri Arts &amp; Crafts"/></a>
-  <a href="https://www.dhanu.me/work/akulas-kitchen"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-03.svg" width="49%" alt="Akula's Kitchen"/></a>
-  <a href="https://www.dhanu.me/work/cakepoprush"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-04.svg" width="49%" alt="CakePopRush"/></a>
-  <a href="https://www.dhanu.me/work/tutorboard"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-05.svg" width="49%" alt="Tutorboard"/></a>
-  <a href="https://www.dhanu.me/#work"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/project-more.svg" width="49%" alt="See all work on dhanu.me"/></a>
-  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/toolkit.svg" width="100%" alt="Python, JavaScript, TypeScript, Java, C++, React, React Native, Expo, Tailwind, HTML/CSS, Node.js, FastAPI, ChromaDB, RAG, OCR/NLP, MySQL, REST APIs, Vercel, Git, Cloud"/>
-  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/marquee.svg" width="100%" alt="Connect, innovate, build, deploy"/>
-  <a href="https://www.dhanu.me/contact"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@34a0f0477679a96da93d9749f207100b24b5039a/assets/cta.svg" width="100%" alt="Have a project in mind? Let’s build it together."/></a>
+  <a href="https://www.dhanu.me/"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/hero.svg" width="100%" alt="Dhanush Atmakuri — Full-Stack Engineer & AI Systems Builder. What I do: web, apps, commerce, AI, automation, design."/></a>
+  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/h-work.svg" width="100%" alt="Selected work"/>
+  <a href="https://www.dhanu.me/work/washing-basket"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-01.svg" width="49%" alt="Washing Basket"/></a>
+  <a href="https://www.dhanu.me/work/siri-arts-and-crafts"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-02.svg" width="49%" alt="Siri Arts &amp; Crafts"/></a>
+  <a href="https://www.dhanu.me/work/akulas-kitchen"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-03.svg" width="49%" alt="Akula's Kitchen"/></a>
+  <a href="https://www.dhanu.me/work/cakepoprush"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-04.svg" width="49%" alt="CakePopRush"/></a>
+  <a href="https://www.dhanu.me/work/tutorboard"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-05.svg" width="49%" alt="Tutorboard"/></a>
+  <a href="https://www.dhanu.me/#work"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/project-more.svg" width="49%" alt="See all work on dhanu.me"/></a>
+  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/toolkit.svg" width="100%" alt="Python, JavaScript, TypeScript, Java, C++, React, React Native, Expo, Tailwind, HTML/CSS, Node.js, FastAPI, ChromaDB, RAG, OCR/NLP, MySQL, REST APIs, Vercel, Git, Cloud"/>
+  <img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/marquee.svg" width="100%" alt="Connect, innovate, build, deploy"/>
+  <a href="https://www.dhanu.me/contact"><img src="https://cdn.jsdelivr.net/gh/Dhanush1376/Dhanush1376@01d5cd68fce01939eebf13b24be04723de5a1ba7/assets/cta.svg" width="100%" alt="Have a project in mind? Let’s build it together."/></a>
 </p>
 
 <p align="center">
