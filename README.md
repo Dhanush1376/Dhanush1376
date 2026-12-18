@@ -23,11 +23,18 @@
 
 <img src="./assets/h-work.svg" width="100%" alt="Selected work"/>
 
-<a href="https://www.dhanu.me/work/washing-basket"><img src="./assets/work-01.svg" width="100%" alt="Washing Basket"/></a>
-<a href="https://www.dhanu.me/work/siri-arts-and-crafts"><img src="./assets/work-02.svg" width="100%" alt="Siri Arts &amp; Crafts"/></a>
-<a href="https://www.dhanu.me/work/akulas-kitchen"><img src="./assets/work-03.svg" width="100%" alt="Akula's Kitchen"/></a>
-<a href="https://www.dhanu.me/work/cakepoprush"><img src="./assets/work-04.svg" width="100%" alt="CakePopRush"/></a>
-<a href="https://www.dhanu.me/work/tutorboard"><img src="./assets/work-05.svg" width="100%" alt="Tutorboard"/></a>
+<p align="center">
+  <a href="https://www.dhanu.me/work/washing-basket"><img src="./assets/work-01.svg" width="49%" alt="Washing Basket"/></a>
+  <a href="https://www.dhanu.me/work/siri-arts-and-crafts"><img src="./assets/work-02.svg" width="49%" alt="Siri Arts &amp; Crafts"/></a>
+</p>
+<p align="center">
+  <a href="https://www.dhanu.me/work/akulas-kitchen"><img src="./assets/work-03.svg" width="49%" alt="Akula's Kitchen"/></a>
+  <a href="https://www.dhanu.me/work/cakepoprush"><img src="./assets/work-04.svg" width="49%" alt="CakePopRush"/></a>
+</p>
+<p align="center">
+  <a href="https://www.dhanu.me/work/tutorboard"><img src="./assets/work-05.svg" width="49%" alt="Tutorboard"/></a>
+  <a href="https://www.dhanu.me/#work"><img src="./assets/work-more.svg" width="49%" alt="See all work on dhanu.me"/></a>
+</p>
 
 <br/>
 
