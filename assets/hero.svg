@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Dhanush Atmakuri — Full-Stack Engineer and AI Systems Builder">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0E0F12" stroke-opacity=".06"/>
+    </pattern>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#FBF9F5" fill-opacity=".14"/>
+    </pattern>
+    <clipPath id="page"><rect width="1200" height="560" rx="32"/></clipPath>
+    <style>
+      .sans{font-family:'Schibsted Grotesk','Plus Jakarta Sans','Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .mono{font-family:'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace}
+      .rise{opacity:0;animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
+      @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+      .tapeA{animation:slideL 24s linear infinite}
+      .tapeB{animation:slideR 28s linear infinite}
+      @keyframes slideL{from{transform:translateX(0)}to{transform:translateX(-700px)}}
+      @keyframes slideR{from{transform:translateX(-700px)}to{transform:translateX(0)}}
+      .word{opacity:0;animation:word 10s infinite}
+      .w2{animation-delay:2.5s}.w3{animation-delay:5s}.w4{animation-delay:7.5s}
+      @keyframes word{0%{opacity:0;transform:translateY(22px)}5%,22%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-22px)}}
+      .spin{animation:spin 18s linear infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .live{animation:live 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes live{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}
+      .blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+      .bob{animation:bob 6s ease-in-out infinite}
+      @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-1deg)}}
+      .bar{animation:bar 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:left}
+      @keyframes bar{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(1)}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#page)">
+    <rect width="1200" height="560" fill="#FBF9F5"/>
+    <rect width="1200" height="560" fill="url(#grid)"/>
+
+    <!-- corner meta -->
+    <text class="mono" x="48" y="62" font-size="14" font-weight="700" fill="#0E0F12" letter-spacing="3">// README.md</text>
+    <text class="mono" x="48" y="86" font-size="12" fill="#7E808F" letter-spacing="2">github.com/Dhanush1376</text>
+
+    <!-- giant name -->
+    <g class="sans" fill="#0E0F12">
+      <text class="rise" x="40" y="214" font-size="132" font-weight="800" letter-spacing="-7">Dhanush</text>
+      <text class="rise" style="animation-delay:.15s" x="40" y="328" font-size="132" font-weight="800" letter-spacing="-7" fill="none" stroke="#0E0F12" stroke-width="2.2">Atmakuri<tspan fill="#94CF4E" stroke="none">.</tspan></text>
+    </g>
+
+    <!-- rotating role line -->
+    <text class="mono" x="46" y="384" font-size="15" font-weight="700" fill="#7E808F" letter-spacing="2">I BUILD →</text>
+    <g class="sans" font-size="30" font-weight="600" letter-spacing="-.5">
+      <text class="word w1" x="160" y="388" fill="#0E0F12">AI systems that actually ship<tspan fill="#9B8AFB">.</tspan></text>
+      <text class="word w2" x="160" y="388" fill="#0E0F12">full-stack products, end to end<tspan fill="#5BB4EA">.</tspan></text>
+      <text class="word w3" x="160" y="388" fill="#0E0F12">RAG pipelines &amp; automations<tspan fill="#FF9F3D">.</tspan></text>
+      <text class="word w4" x="160" y="388" fill="#0E0F12">interfaces people enjoy<tspan fill="#94CF4E">.</tspan></text>
+    </g>
+
+    <!-- spec card -->
+    <g class="bob">
+      <g transform="rotate(4 930 220)">
+        <rect x="776" y="62" width="330" height="330" rx="26" fill="#0E0F12"/>
+        <rect x="776" y="62" width="330" height="330" rx="26" fill="url(#dots)"/>
+        <rect x="796" y="82" width="290" height="44" rx="22" fill="#FBF9F5" fill-opacity=".08"/>
+        <circle cx="818" cy="104" r="5" fill="#94CF4E"/>
+        <circle class="live" cx="818" cy="104" r="5" fill="#94CF4E"/>
+        <text class="mono" x="834" y="109" font-size="13" font-weight="700" fill="#FBF9F5" letter-spacing="1.5">OPEN TO PROJECTS</text>
+
+        <g class="mono" font-size="12" letter-spacing="1.5">
+          <text x="800" y="164" fill="#7E808F">ROLE</text>
+          <text x="1082" y="164" fill="#FBF9F5" text-anchor="end">FULL-STACK · AI</text>
+          <text x="800" y="196" fill="#7E808F">BASE</text>
+          <text x="1082" y="196" fill="#FBF9F5" text-anchor="end">PUNJAB, IN</text>
+          <text x="800" y="228" fill="#7E808F">SINCE</text>
+          <text x="1082" y="228" fill="#FBF9F5" text-anchor="end">2024</text>
+          <text x="800" y="260" fill="#7E808F">SHIPPED</text>
+          <text x="1082" y="260" fill="#FBF9F5" text-anchor="end">05+ PRODUCTS</text>
+        </g>
+        <path d="M800 278H1082" stroke="#FBF9F5" stroke-opacity=".12"/>
+
+        <!-- skill meters -->
+        <g class="mono" font-size="11" fill="#7E808F" letter-spacing="1.5">
+          <text x="800" y="306">AI</text><text x="800" y="332">WEB</text><text x="800" y="358">UI</text>
+        </g>
+        <rect x="846" y="298" width="236" height="10" rx="5" fill="#FBF9F5" fill-opacity=".08"/>
+        <rect class="bar" x="846" y="298" width="236" height="10" rx="5" fill="#9B8AFB"/>
+        <rect x="846" y="324" width="236" height="10" rx="5" fill="#FBF9F5" fill-opacity=".08"/>
+        <rect class="bar" style="animation-delay:.4s" x="846" y="324" width="236" height="10" rx="5" fill="#5BB4EA"/>
+        <rect x="846" y="350" width="236" height="10" rx="5" fill="#FBF9F5" fill-opacity=".08"/>
+        <rect class="bar" style="animation-delay:.8s" x="846" y="350" width="236" height="10" rx="5" fill="#FF9F3D"/>
+      </g>
+    </g>
+
+    <!-- spinning sticker -->
+    <g transform="translate(690 118)"><g class="spin">
+      <circle r="62" fill="#94CF4E" stroke="#0E0F12" stroke-width="2"/>
+      <path id="ring" d="M0 -46 a46 46 0 1 1 -0.1 0" fill="none"/>
+      <text class="mono" font-size="10.5" font-weight="800" fill="#0E0F12" letter-spacing="2.4"><textPath href="#ring">SYSTEMS ✦ CLARITY ✦ EXECUTION ✦ CRAFT ✦ </textPath></text>
+      <path d="M0 -14 L4 -4 L14 0 L4 4 L0 14 L-4 4 L-14 0 L-4 -4Z" fill="#0E0F12"/>
+    </g></g>
+
+    <!-- tapes -->
+    <g transform="rotate(-3 600 470)">
+      <rect x="-60" y="448" width="1320" height="38" fill="#0E0F12"/>
+      <g class="tapeA mono" font-size="15" font-weight="700" fill="#FBF9F5" letter-spacing="1.5">
+        <text x="0" y="473" textLength="690" lengthAdjust="spacing">PYTHON ✦ REACT ✦ NODE ✦ FASTAPI ✦ CHROMADB ✦ RAG ✦</text>
+        <text x="700" y="473" textLength="690" lengthAdjust="spacing">PYTHON ✦ REACT ✦ NODE ✦ FASTAPI ✦ CHROMADB ✦ RAG ✦</text>
+        <text x="1400" y="473" textLength="690" lengthAdjust="spacing">PYTHON ✦ REACT ✦ NODE ✦ FASTAPI ✦ CHROMADB ✦ RAG ✦</text>
+      </g>
+    </g>
+    <g transform="rotate(2 600 515)">
+      <rect x="-60" y="496" width="1320" height="38" fill="#9B8AFB"/>
+      <g class="tapeB mono" font-size="15" font-weight="700" fill="#0E0F12" letter-spacing="1.5">
+        <text x="-700" y="521" textLength="690" lengthAdjust="spacing">THINK IN SYSTEMS  •  DESIGN WITH INTENT  •  SHIP  •</text>
+        <text x="0" y="521" textLength="690" lengthAdjust="spacing">THINK IN SYSTEMS  •  DESIGN WITH INTENT  •  SHIP  •</text>
+        <text x="700" y="521" textLength="690" lengthAdjust="spacing">THINK IN SYSTEMS  •  DESIGN WITH INTENT  •  SHIP  •</text>
+        <text x="1400" y="521" textLength="690" lengthAdjust="spacing">THINK IN SYSTEMS  •  DESIGN WITH INTENT  •  SHIP  •</text>
+      </g>
+    </g>
+  </g>
+</svg>
