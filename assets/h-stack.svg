@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="EXPERTISE The toolkit"><defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="EXPERTISE The toolkit"><defs><style>
 .sans{font-family:'Schibsted Grotesk','Plus Jakarta Sans','Segoe UI',Inter,Helvetica,Arial,sans-serif}.mono{font-family:'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace}
 .rise{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
@@ -7,4 +7,4 @@
 .blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 .spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
 @keyframes spin{to{transform:rotate(360deg)}}
-</style></defs><rect width="1200" height="128" fill="#FBF9F5" rx="24"/><circle cx="46" cy="44" r="5" fill="#94CF4E"/><text class="mono" x="60" y="48" font-size="12" font-weight="700" fill="#7E808F" letter-spacing="3">EXPERTISE</text><text class="sans rise" x="38" y="100" font-size="52" font-weight="700" fill="#0E0F12" letter-spacing="-2">The toolkit</text><text class="mono" x="1162" y="100" font-size="14" font-weight="700" fill="#7E808F" text-anchor="end" letter-spacing="3">4 GROUPS</text></svg>
+</style></defs><rect width="1200" height="148" fill="#FBF9F5" rx="24"/><circle cx="46" cy="46" r="5" fill="#94CF4E"/><text class="sans" x="60" y="51" font-size="14" font-weight="600" fill="#7E808F" letter-spacing="1.5">Expertise</text><text class="sans rise" x="38" y="120" font-size="52" font-weight="700" fill="#0E0F12" letter-spacing="-2">The toolkit</text><text class="sans" x="1162" y="120" font-size="15" font-weight="600" fill="#7E808F" text-anchor="end">4 groups</text></svg>

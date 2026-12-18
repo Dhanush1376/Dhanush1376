@@ -44,5 +44,5 @@
 <br/><br/>
 
 <a href="https://www.dhanu.me/">
-  <img src="./assets/cta.svg" width="100%" alt="Got an idea? Let’s ship it."/>
+  <img src="./assets/cta.svg" width="100%" alt="Have a project in mind? Let’s build it together."/>
 </a>
