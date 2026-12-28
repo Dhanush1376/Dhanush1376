@@ -23,7 +23,7 @@
 <rect width="1200" height="440" fill="#FBF9F5"/>
 <rect width="1200" height="440" filter="url(#grain)" opacity=".09"/>
 
-<g class="fade"><text class="sans" x="46.8" y="62" font-size="17" font-weight="700" letter-spacing="-0.33999999999999997" word-spacing="1" fill="#0E0F12">Dhanush Atmakuri</text><circle cx="998" cy="56" r="4.5" fill="#94CF4E"/><circle class="live" cx="998" cy="56" r="4.5" fill="#94CF4E"/><text class="sans" x="1152" y="62" font-size="17" font-weight="600" letter-spacing="-0.33999999999999997" word-spacing="1" fill="#6E7080" text-anchor="end">Open to projects</text></g>
+<g class="fade"><g transform="translate(43.13 38.98) scale(0.6957)"><path d="M17.5 7h7a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 0 5.5 5.5a5.5 5.5 0 0 1 5.5 5.5v7a10.5 10.5 0 0 1-10.5 10.5h-13a10.5 10.5 0 0 1-10.5-10.5v-13a10.5 10.5 0 0 1 10.5-10.5z" fill="#0E0F12"/><circle cx="37.8" cy="10.2" r="3.7" fill="#FF7459"/></g><text class="sans" x="81" y="62" font-size="17" font-weight="700" letter-spacing="-0.33999999999999997" word-spacing="1" fill="#0E0F12">Dhanush Atmakuri</text><circle cx="998" cy="56" r="4.5" fill="#94CF4E"/><circle class="live" cx="998" cy="56" r="4.5" fill="#94CF4E"/><text class="sans" x="1152" y="62" font-size="17" font-weight="600" letter-spacing="-0.33999999999999997" word-spacing="1" fill="#6E7080" text-anchor="end">Open to projects</text></g>
 
 <g clip-path="url(#nameMask)">
 <g class="reveal"><text class="sans" x="37.2" y="392" font-size="156" font-weight="750" fill="#0E0F12" letter-spacing="-7.5">Dhanush</text><circle cx="670.5" cy="378" r="14" fill="#FF9F3D"/></g>
